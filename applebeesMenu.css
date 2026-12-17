@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: #820303;
+background: radial-gradient(circle, rgba(130, 3, 3, 1) 0%, rgba(0, 0, 0, 1) 89%);
+  font-family: Georgia, serif;
+  color: #ffffff;
+}
+
+#header {
+  text-align: center;
+  padding: 50px 20px;
+  
+}
+
+.section {
+  padding: 50px 20px;
+}
+
